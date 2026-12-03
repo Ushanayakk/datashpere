@@ -1,0 +1,6 @@
+id name usn sens
+1 uk 12 21
+2 ug 13 22
+3 uh 14 23
+4 um 15 24
+5 us 16 25
